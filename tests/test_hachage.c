@@ -95,10 +95,10 @@ void test_ajouter_hash_table(){
 //la fonction retourne rien pour que on peut faire un test avec des assert().
 void test_afficher_hash_table() {
     hash_table *h_table = creer_hash_table(10, &hash);
-    ajouter_hash_table(h_table, "Syphax",1);
-    ajouter_hash_table(h_table, "Massi",2);
-    ajouter_hash_table(h_table, "Riad",3);
-    ajouter_hash_table(h_table, "Huges",4);
+    ajouter_hash_table(h_table, "pomme",1);
+    ajouter_hash_table(h_table, "poire",2);
+    ajouter_hash_table(h_table, "cerise",3);
+    ajouter_hash_table(h_table, "fraise",4);
 
     printf("affichage de la table:\n");
     afficher_hash_table(h_table);
@@ -206,7 +206,7 @@ int main(int argc, char *argv[]){
     printf("===============================================================test ajouter_hash_table ok !\n");
 
     test_afficher_hash_table();
-    printf("=========si la fonction affiche  ses nom donc elle est juste (Syphax,Massi,Riad,Huges)====== ok !\n");
+    printf("=========si la fonction affiche  ses nom donc elle est juste (pomme,poire,cerise,fraise)====== ok !\n");
 
     test_rechercher_hash_table();
     printf("===============================================================test rechercher_hash_table!\n");
